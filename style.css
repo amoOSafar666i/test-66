@@ -1,0 +1,22 @@
+body{
+background-color: blueviolet;
+
+
+}
+.ddd{
+color: chocolate;
+
+
+
+transition: all 20s;
+}
+.ddd:hover{
+margin-left: 1000px;
+transition: all 5s;
+
+
+
+
+
+
+}
